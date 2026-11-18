@@ -1,0 +1,10 @@
+AUCTION SUMMARY #1
+========================================
+Product       : rings (Fashion)
+Seller        : hemi
+Starting price: Rs. 5,000
+Ran from      : 18-Nov 23:23:48 to 18-Nov 23:26:48
+Total bids    : 0
+WINNER        : none (no bids)
+
+Bid history (highest first):
