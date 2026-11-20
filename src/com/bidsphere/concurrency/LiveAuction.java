@@ -19,7 +19,6 @@ public class LiveAuction {
     private final long startingPrice;
     private final long minIncrement;
     private final LocalDateTime endTime;
-
     private long highestBid;
     private int highestBidderId;     // 0 = nobody yet
     private boolean open = true;
@@ -55,7 +54,7 @@ public class LiveAuction {
         } catch (SQLException e) {
             throw new DatabaseException("Could not save bid", e);
         }
-        int previous = highestBidderId;           // 2. only now change memory
+        int previous = highestBidderId;        
         highestBid = amount;
         highestBidderId = bidderId;
         version++;

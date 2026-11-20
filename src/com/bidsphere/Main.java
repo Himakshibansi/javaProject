@@ -1,5 +1,4 @@
 package com.bidsphere;
-
 import com.bidsphere.exception.DatabaseException;
 import com.bidsphere.ui.AppContext;
 import com.bidsphere.ui.ConsoleIO;
