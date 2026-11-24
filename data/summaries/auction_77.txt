@@ -1,0 +1,11 @@
+AUCTION SUMMARY #77
+========================================
+Product       : SchedulerAuto Test11 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 15:57:35 to 24-Nov 15:58:37
+Total bids    : 1
+WINNER        : test_bidder_a at Rs. 12,000
+
+Bid history (highest first):
+  24-Nov 15:58:35  test_bidder_a  Rs. 12,000

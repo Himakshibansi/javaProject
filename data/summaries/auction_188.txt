@@ -1,0 +1,12 @@
+AUCTION SUMMARY #188
+========================================
+Product       : SimulBidStop Test17 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 16:02:32 to 24-Nov 16:18:32
+Total bids    : 2
+WINNER        : test_bidder_c at Rs. 18,000
+
+Bid history (highest first):
+  24-Nov 16:03:32  test_bidder_c  Rs. 18,000
+  24-Nov 16:03:32  test_bidder_b  Rs. 15,000

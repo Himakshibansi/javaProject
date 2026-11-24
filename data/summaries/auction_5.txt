@@ -1,0 +1,11 @@
+AUCTION SUMMARY #5
+========================================
+Product       : Watch Test4 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 14:53:12 to 24-Nov 15:04:12
+Total bids    : 1
+WINNER        : test_bidder_a at Rs. 15,000
+
+Bid history (highest first):
+  24-Nov 14:54:12  test_bidder_a  Rs. 15,000

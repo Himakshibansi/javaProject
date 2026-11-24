@@ -1,0 +1,12 @@
+AUCTION SUMMARY #26
+========================================
+Product       : Tablet Test7 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 14:54:36 to 24-Nov 15:05:36
+Total bids    : 2
+WINNER        : test_bidder_b at Rs. 15,000
+
+Bid history (highest first):
+  24-Nov 14:55:36  test_bidder_b  Rs. 15,000
+  24-Nov 14:55:36  test_bidder_a  Rs. 11,000

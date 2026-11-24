@@ -1,4 +1,4 @@
--- BidSphere schema. Safe to run many times (IF NOT EXISTS). The app runs this file automatically at start-up.
+-- BidMatrix schema. Safe to run many times (IF NOT EXISTS). The app runs this file automatically at start-up.
 
 CREATE TABLE IF NOT EXISTS users (
     id            INT AUTO_INCREMENT PRIMARY KEY,
@@ -59,4 +59,14 @@ CREATE TABLE IF NOT EXISTS auction_results (
     closed_at      DATETIME NOT NULL,
     FOREIGN KEY (auction_id) REFERENCES auctions(id),
     FOREIGN KEY (winner_id)  REFERENCES users(id)
+);
+
+CREATE TABLE IF NOT EXISTS notifications (
+    id         INT AUTO_INCREMENT PRIMARY KEY,
+    user_id    INT NOT NULL,
+    message    VARCHAR(500) NOT NULL,
+    is_read    BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+    INDEX idx_user_unread (user_id, is_read)
 );

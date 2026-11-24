@@ -1,0 +1,11 @@
+AUCTION SUMMARY #10
+========================================
+Product       : Item B Test8 (Books)
+Seller        : test_seller
+Starting price: Rs. 20,000
+Ran from      : 24-Nov 14:53:13 to 24-Nov 15:04:13
+Total bids    : 1
+WINNER        : test_bidder_b at Rs. 25,000
+
+Bid history (highest first):
+  24-Nov 14:54:13  test_bidder_b  Rs. 25,000

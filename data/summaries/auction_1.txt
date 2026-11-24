@@ -1,10 +1,12 @@
 AUCTION SUMMARY #1
 ========================================
-Product       : rings (Fashion)
-Seller        : hemi
-Starting price: Rs. 5,000
-Ran from      : 18-Nov 23:23:48 to 18-Nov 23:26:48
-Total bids    : 0
-WINNER        : none (no bids)
+Product       : laptop (Electronics)
+Seller        : chirag
+Starting price: Rs. 10,000
+Ran from      : 23-Nov 20:14:22 to 23-Nov 21:14:22
+Total bids    : 2
+WINNER        : paras at Rs. 15,000
 
 Bid history (highest first):
+  23-Nov 20:41:46  paras  Rs. 15,000
+  23-Nov 20:20:27  root  Rs. 11,000

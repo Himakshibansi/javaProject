@@ -1,0 +1,660 @@
+2026-11-18T23:23:48.093206100  user#2 <- Your auction #1 (rings) is now LIVE.
+2026-11-18T23:26:48.224538100  user#2 <- Your auction #1 (rings) ended with no bids.
+2026-11-23T20:20:27.205670700  user#3 <- New bid on #1 (laptop): Rs. 11,000 by root.
+2026-11-23T20:41:46.561451500  user#2 <- You were OUTBID on #1 (laptop). New highest: Rs. 15,000 by paras.
+2026-11-23T20:41:46.562451900  user#3 <- New bid on #1 (laptop): Rs. 15,000 by paras.
+2026-11-24T14:40:21.196065900  user#4 <- YOU WON auction #1 (laptop) for Rs. 15,000!
+2026-11-24T14:40:21.196065900  user#3 <- Your auction #1 (laptop) SOLD to paras for Rs. 15,000.
+2026-11-24T14:54:11.087041800  user#5 <- New bid on #2 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:12.120623  user#5 <- New bid on #3 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T14:54:12.134641500  user#6 <- You were OUTBID on #3 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T14:54:12.140634700  user#5 <- New bid on #3 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T14:54:12.150641700  user#7 <- You were OUTBID on #3 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T14:54:12.156693300  user#5 <- New bid on #3 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T14:54:12.176894  user#5 <- New bid on #4 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T14:54:12.188088700  user#6 <- You were OUTBID on #4 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:12.193095300  user#5 <- New bid on #4 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:12.197090  user#7 <- You were OUTBID on #4 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T14:54:12.203804  user#5 <- New bid on #4 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T14:54:12.222741800  user#5 <- New bid on #5 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T14:54:12.264040600  user#5 <- New bid on #6 (Console Test5): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:12.270040600  user#7 <- You were OUTBID on #6 (Console Test5). New highest: Rs. 20,000 by test_bidder_d.
+2026-11-24T14:54:12.275040600  user#9 <- You were OUTBID on #6 (Console Test5). New highest: Rs. 25,000 by test_bidder_a.
+2026-11-24T14:54:12.276451  user#5 <- New bid on #6 (Console Test5): Rs. 20,000 by test_bidder_d.
+2026-11-24T14:54:12.282463600  user#5 <- New bid on #6 (Console Test5): Rs. 25,000 by test_bidder_a.
+2026-11-24T14:54:12.283462900  user#6 <- You were OUTBID on #6 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T14:54:12.331619100  user#5 <- New bid on #6 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T14:54:12.396012300  user#5 <- New bid on #8 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T14:54:12.409046800  user#6 <- You were OUTBID on #8 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:12.414050600  user#5 <- New bid on #8 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:13.307186200  user#5 <- New bid on #9 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T14:54:13.325187500  user#5 <- New bid on #10 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T14:54:33.228472300  user#5 <- Your auction #7 (Expired Item) ended with no bids.
+2026-11-24T14:54:33.817629600  user#5 <- New bid on #11 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:34.854978200  user#5 <- New bid on #12 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T14:54:34.868974800  user#6 <- You were OUTBID on #12 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T14:54:34.875974400  user#5 <- New bid on #12 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T14:54:34.883976100  user#7 <- You were OUTBID on #12 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T14:54:34.889361300  user#5 <- New bid on #12 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T14:54:34.912460600  user#5 <- New bid on #13 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T14:54:34.926460900  user#6 <- You were OUTBID on #13 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:34.933460700  user#5 <- New bid on #13 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:34.937461500  user#7 <- You were OUTBID on #13 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T14:54:34.942956200  user#5 <- New bid on #13 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T14:54:34.963631100  user#5 <- New bid on #14 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T14:54:35.002127  user#5 <- New bid on #15 (Console Test5): Rs. 18,000 by test_bidder_b.
+2026-11-24T14:54:35.008128100  user#7 <- You were OUTBID on #15 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T14:54:35.015131100  user#5 <- New bid on #15 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T14:54:35.082208700  user#5 <- New bid on #17 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T14:54:35.100223400  user#6 <- You were OUTBID on #17 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:35.104833900  user#5 <- New bid on #17 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:54:35.993474300  user#5 <- New bid on #18 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T14:54:36.013475800  user#5 <- New bid on #19 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T14:55:34.248000400  user#5 <- Your auction #16 (Expired Item) ended with no bids.
+2026-11-24T14:55:34.828115600  user#5 <- New bid on #20 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:55:35.881553800  user#5 <- New bid on #21 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T14:55:35.896970700  user#6 <- You were OUTBID on #21 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T14:55:35.902340500  user#5 <- New bid on #21 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T14:55:35.909983900  user#7 <- You were OUTBID on #21 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T14:55:35.915893100  user#5 <- New bid on #21 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T14:55:35.933354300  user#5 <- New bid on #22 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T14:55:35.943837400  user#6 <- You were OUTBID on #22 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T14:55:35.948830300  user#5 <- New bid on #22 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:55:35.953839900  user#7 <- You were OUTBID on #22 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T14:55:35.958508400  user#5 <- New bid on #22 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T14:55:35.976946100  user#5 <- New bid on #23 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T14:55:36.015704500  user#5 <- New bid on #24 (Console Test5): Rs. 18,000 by test_bidder_b.
+2026-11-24T14:55:36.020668600  user#7 <- You were OUTBID on #24 (Console Test5). New highest: Rs. 20,000 by test_bidder_d.
+2026-11-24T14:55:36.025667900  user#5 <- New bid on #24 (Console Test5): Rs. 20,000 by test_bidder_d.
+2026-11-24T14:55:36.030668700  user#9 <- You were OUTBID on #24 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T14:55:36.035180900  user#5 <- New bid on #24 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T14:55:36.127208300  user#5 <- New bid on #26 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T14:55:36.157202100  user#6 <- You were OUTBID on #26 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T14:55:36.164210200  user#5 <- New bid on #26 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T14:55:37.081697800  user#5 <- New bid on #27 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T14:55:37.107693900  user#5 <- New bid on #28 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T15:02:27.616035400  user#5 <- Your auction #25 (Expired Item) ended with no bids.
+2026-11-24T15:04:11.036349  user#7 <- YOU WON auction #2 (Laptop Test1) for Rs. 15,000!
+2026-11-24T15:04:11.044543  user#5 <- Your auction #2 (Laptop Test1) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:04:12.037068900  user#8 <- YOU WON auction #3 (Smartphone Test2) for Rs. 8,000!
+2026-11-24T15:04:12.042067  user#5 <- Your auction #3 (Smartphone Test2) SOLD to test_bidder_c for Rs. 8,000.
+2026-11-24T15:04:12.053072300  user#6 <- YOU WON auction #5 (Watch Test4) for Rs. 15,000!
+2026-11-24T15:04:12.057072600  user#5 <- Your auction #5 (Watch Test4) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:04:12.068584700  user#8 <- YOU WON auction #6 (Console Test5) for Rs. 30,000!
+2026-11-24T15:04:12.072585600  user#5 <- Your auction #6 (Console Test5) SOLD to test_bidder_c for Rs. 30,000.
+2026-11-24T15:04:12.084585  user#6 <- YOU WON auction #4 (Camera Test3) for Rs. 20,000!
+2026-11-24T15:04:12.089585100  user#5 <- Your auction #4 (Camera Test3) SOLD to test_bidder_a for Rs. 20,000.
+2026-11-24T15:04:12.100584900  user#7 <- YOU WON auction #8 (Tablet Test7) for Rs. 15,000!
+2026-11-24T15:04:12.104599200  user#5 <- Your auction #8 (Tablet Test7) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:04:13.026554300  user#7 <- YOU WON auction #10 (Item B Test8) for Rs. 25,000!
+2026-11-24T15:04:13.034549  user#5 <- Your auction #10 (Item B Test8) SOLD to test_bidder_b for Rs. 25,000.
+2026-11-24T15:04:13.056562300  user#6 <- YOU WON auction #9 (Item A Test8) for Rs. 12,000!
+2026-11-24T15:04:13.063554600  user#5 <- Your auction #9 (Item A Test8) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:04:33.041209700  user#7 <- YOU WON auction #11 (Laptop Test1) for Rs. 15,000!
+2026-11-24T15:04:33.049577600  user#5 <- Your auction #11 (Laptop Test1) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:04:35.043103900  user#8 <- YOU WON auction #12 (Smartphone Test2) for Rs. 8,000!
+2026-11-24T15:04:35.048809700  user#5 <- Your auction #12 (Smartphone Test2) SOLD to test_bidder_c for Rs. 8,000.
+2026-11-24T15:04:35.061814900  user#6 <- YOU WON auction #13 (Camera Test3) for Rs. 20,000!
+2026-11-24T15:04:35.066806600  user#5 <- Your auction #13 (Camera Test3) SOLD to test_bidder_a for Rs. 20,000.
+2026-11-24T15:04:35.080812500  user#6 <- YOU WON auction #14 (Watch Test4) for Rs. 15,000!
+2026-11-24T15:04:35.088318900  user#5 <- Your auction #14 (Watch Test4) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:04:35.096328400  user#8 <- YOU WON auction #15 (Console Test5) for Rs. 30,000!
+2026-11-24T15:04:35.101331800  user#5 <- Your auction #15 (Console Test5) SOLD to test_bidder_c for Rs. 30,000.
+2026-11-24T15:04:35.112326300  user#7 <- YOU WON auction #17 (Tablet Test7) for Rs. 15,000!
+2026-11-24T15:04:35.117318700  user#5 <- Your auction #17 (Tablet Test7) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:04:36.035807500  user#7 <- YOU WON auction #19 (Item B Test8) for Rs. 25,000!
+2026-11-24T15:04:36.044881300  user#5 <- Your auction #19 (Item B Test8) SOLD to test_bidder_b for Rs. 25,000.
+2026-11-24T15:04:36.078814  user#6 <- YOU WON auction #18 (Item A Test8) for Rs. 12,000!
+2026-11-24T15:04:36.086811100  user#5 <- Your auction #18 (Item A Test8) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:04:40.031395  user#3 <- Your auction #29 (laptop) is now LIVE.
+2026-11-24T15:05:34.040220200  user#7 <- YOU WON auction #20 (Laptop Test1) for Rs. 15,000!
+2026-11-24T15:05:34.051218500  user#5 <- Your auction #20 (Laptop Test1) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:05:36.024644200  user#8 <- YOU WON auction #24 (Console Test5) for Rs. 30,000!
+2026-11-24T15:05:36.030644500  user#5 <- Your auction #24 (Console Test5) SOLD to test_bidder_c for Rs. 30,000.
+2026-11-24T15:05:36.032644400  user#8 <- YOU WON auction #21 (Smartphone Test2) for Rs. 8,000!
+2026-11-24T15:05:36.041644400  user#5 <- Your auction #21 (Smartphone Test2) SOLD to test_bidder_c for Rs. 8,000.
+2026-11-24T15:05:36.043644900  user#7 <- YOU WON auction #26 (Tablet Test7) for Rs. 15,000!
+2026-11-24T15:05:36.049644100  user#5 <- Your auction #26 (Tablet Test7) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:05:36.061644600  user#6 <- YOU WON auction #22 (Camera Test3) for Rs. 20,000!
+2026-11-24T15:05:36.064644600  user#6 <- YOU WON auction #23 (Watch Test4) for Rs. 15,000!
+2026-11-24T15:05:36.065644600  user#5 <- Your auction #22 (Camera Test3) SOLD to test_bidder_a for Rs. 20,000.
+2026-11-24T15:05:36.069649700  user#5 <- Your auction #23 (Watch Test4) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:05:37.020649600  user#7 <- YOU WON auction #28 (Item B Test8) for Rs. 25,000!
+2026-11-24T15:05:37.031648300  user#5 <- Your auction #28 (Item B Test8) SOLD to test_bidder_b for Rs. 25,000.
+2026-11-24T15:05:37.042647900  user#6 <- YOU WON auction #27 (Item A Test8) for Rs. 12,000!
+2026-11-24T15:05:37.048648400  user#5 <- Your auction #27 (Item A Test8) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:06:35.691193700  user#3 <- New bid on #29 (laptop): Rs. 10,000 by root.
+2026-11-24T15:07:48.355733900  user#2 <- You were OUTBID on #29 (laptop). New highest: Rs. 11,000 by paras.
+2026-11-24T15:07:48.362941300  user#3 <- New bid on #29 (laptop): Rs. 11,000 by paras.
+2026-11-24T15:09:21.134985300  user#4 <- You were OUTBID on #29 (laptop). New highest: Rs. 15,000 by root.
+2026-11-24T15:09:21.145986900  user#3 <- New bid on #29 (laptop): Rs. 15,000 by root.
+2026-11-24T15:13:10.737055300  user#2 <- You were OUTBID on #29 (laptop). New highest: Rs. 20,000 by paras.
+2026-11-24T15:13:10.744048  user#3 <- New bid on #29 (laptop): Rs. 20,000 by paras.
+2026-11-24T15:14:40.033750100  user#4 <- YOU WON auction #29 (laptop) for Rs. 20,000!
+2026-11-24T15:14:40.043752200  user#3 <- Your auction #29 (laptop) SOLD to paras for Rs. 20,000.
+2026-11-24T15:21:19.362289500  user#5 <- New bid on #30 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:21:20.407290200  user#5 <- New bid on #31 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T15:21:20.419303500  user#6 <- You were OUTBID on #31 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T15:21:20.424294600  user#5 <- New bid on #31 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T15:21:20.431296400  user#7 <- You were OUTBID on #31 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T15:21:20.436460700  user#5 <- New bid on #31 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T15:21:20.455963700  user#5 <- New bid on #32 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:21:20.465978400  user#6 <- You were OUTBID on #32 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:21:20.470988300  user#5 <- New bid on #32 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:21:20.474989100  user#7 <- You were OUTBID on #32 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T15:21:20.481082600  user#5 <- New bid on #32 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T15:21:20.502199500  user#5 <- New bid on #33 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:21:20.545577700  user#5 <- New bid on #34 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T15:21:20.609563100  user#5 <- New bid on #36 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:21:20.621565600  user#6 <- You were OUTBID on #36 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:21:20.626565300  user#5 <- New bid on #36 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:21:21.512985400  user#5 <- New bid on #37 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:21:21.528477300  user#5 <- New bid on #38 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T15:21:21.553922500  user#5 <- New bid on #39 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:21:21.569034700  user#6 <- YOU WON auction #39 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T15:21:21.574035900  user#5 <- Your auction #39 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:21:21.600091500  user#5 <- New bid on #40 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T15:21:21.612622800  user#7 <- YOU WON auction #40 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T15:21:21.619621900  user#5 <- Your auction #40 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T15:21:21.640911800  user#5 <- New bid on #41 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:21:21.658034900  user#5 <- Your auction #35 (Expired Item) ended with no bids.
+2026-11-24T15:21:24.030452  user#6 <- YOU WON auction #41 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T15:21:24.035448900  user#5 <- Your auction #41 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:29:45.051741700  user#3 <- New bid on #42 (laptop): Rs. 5,500 by root.
+2026-11-24T15:30:07.009406700  user#2 <- You were OUTBID on #42 (laptop). New highest: Rs. 6,000 by paras.
+2026-11-24T15:30:07.018407400  user#3 <- New bid on #42 (laptop): Rs. 6,000 by paras.
+2026-11-24T15:31:07.936719400  user#4 <- You were OUTBID on #42 (laptop). New highest: Rs. 10,000 by root.
+2026-11-24T15:31:07.944721800  user#3 <- New bid on #42 (laptop): Rs. 10,000 by root.
+2026-11-24T15:33:23.040832200  user#2 <- YOU WON auction #42 (laptop) for Rs. 10,000!
+2026-11-24T15:33:23.045868900  user#3 <- Your auction #42 (laptop) SOLD to root for Rs. 10,000.
+2026-11-24T15:35:26.797561600  user#3 <- New bid on #44 (laptop): Rs. 10,000 by root.
+2026-11-24T15:56:37.962378100  user#7 <- YOU WON auction #30 (Laptop Test1) for Rs. 15,000!
+2026-11-24T15:56:37.972383400  user#8 <- YOU WON auction #31 (Smartphone Test2) for Rs. 8,000!
+2026-11-24T15:56:37.973382100  user#5 <- Your auction #30 (Laptop Test1) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:56:37.979381900  user#5 <- Your auction #31 (Smartphone Test2) SOLD to test_bidder_c for Rs. 8,000.
+2026-11-24T15:56:37.995894100  user#6 <- YOU WON auction #32 (Camera Test3) for Rs. 20,000!
+2026-11-24T15:56:38.001896400  user#5 <- Your auction #32 (Camera Test3) SOLD to test_bidder_a for Rs. 20,000.
+2026-11-24T15:56:38.007893800  user#6 <- YOU WON auction #33 (Watch Test4) for Rs. 15,000!
+2026-11-24T15:56:38.013895  user#5 <- Your auction #33 (Watch Test4) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:56:38.017893700  user#7 <- YOU WON auction #36 (Tablet Test7) for Rs. 15,000!
+2026-11-24T15:56:38.020894200  user#6 <- YOU WON auction #37 (Item A Test8) for Rs. 12,000!
+2026-11-24T15:56:38.024894600  user#5 <- Your auction #36 (Tablet Test7) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:56:38.026894  user#5 <- Your auction #37 (Item A Test8) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:56:38.027894500  user#7 <- YOU WON auction #38 (Item B Test8) for Rs. 25,000!
+2026-11-24T15:56:38.035895600  user#5 <- Your auction #38 (Item B Test8) SOLD to test_bidder_b for Rs. 25,000.
+2026-11-24T15:56:38.036894600  user#8 <- YOU WON auction #34 (Console Test5) for Rs. 30,000!
+2026-11-24T15:56:38.042894800  user#5 <- Your auction #34 (Console Test5) SOLD to test_bidder_c for Rs. 30,000.
+2026-11-24T15:56:38.597595100  user#5 <- New bid on #45 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:39.650366300  user#5 <- New bid on #46 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T15:56:39.677634600  user#6 <- You were OUTBID on #46 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T15:56:39.687168200  user#5 <- New bid on #46 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T15:56:39.698786  user#7 <- You were OUTBID on #46 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T15:56:39.704976  user#5 <- New bid on #46 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T15:56:39.733941700  user#5 <- New bid on #47 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:56:39.761536700  user#6 <- You were OUTBID on #47 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:39.770747100  user#5 <- New bid on #47 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:39.779269400  user#7 <- You were OUTBID on #47 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T15:56:39.785014600  user#5 <- New bid on #47 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T15:56:39.811000500  user#5 <- New bid on #48 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:56:39.858461600  user#5 <- New bid on #49 (Console Test5): Rs. 18,000 by test_bidder_b.
+2026-11-24T15:56:39.862458900  user#7 <- You were OUTBID on #49 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T15:56:39.867294200  user#5 <- New bid on #49 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T15:56:39.933506600  user#5 <- New bid on #51 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:56:39.952506600  user#6 <- You were OUTBID on #51 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:39.957509100  user#5 <- New bid on #51 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:40.915141800  user#5 <- New bid on #52 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:40.950709900  user#5 <- New bid on #53 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T15:56:41.006915200  user#5 <- New bid on #54 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:56:41.030329200  user#6 <- YOU WON auction #54 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T15:56:41.037850500  user#5 <- Your auction #54 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:56:41.085149100  user#5 <- New bid on #55 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T15:56:41.103218400  user#7 <- YOU WON auction #55 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T15:56:41.115344800  user#5 <- Your auction #55 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T15:56:41.194505900  user#5 <- New bid on #56 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:41.249110300  user#5 <- Your auction #50 (Expired Item) ended with no bids.
+2026-11-24T15:56:43.049339800  user#6 <- YOU WON auction #56 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T15:56:43.056888900  user#5 <- Your auction #56 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:56:44.841100600  user#5 <- New bid on #57 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:44.872712600  user#6 <- You were OUTBID on #57 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:44.888671200  user#5 <- New bid on #57 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:44.907053400  user#7 <- YOU WON auction #57 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T15:56:44.919522500  user#5 <- Your auction #57 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:56:45.012775600  user#5 <- Your auction #58 (StopNoBids Test13) ended with no bids.
+2026-11-24T15:56:45.160229800  user#5 <- New bid on #60 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:45.250891800  user#5 <- New bid on #61 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:45.321087900  user#6 <- You were OUTBID on #61 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:45.340933800  user#5 <- New bid on #61 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:45.361834400  user#5 <- Your auction #61 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:56:45.375688300  user#7 <- Auction #61 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:56:45.391255800  user#6 <- Auction #61 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:56:45.603862200  user#5 <- New bid on #62 (SimulBidStop Test17): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:56:45.616697700  user#7 <- YOU WON auction #62 (SimulBidStop Test17) for Rs. 15,000!
+2026-11-24T15:56:45.635582500  user#5 <- Your auction #62 (SimulBidStop Test17) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:56:45.708765200  user#5 <- New bid on #63 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:45.727797700  user#5 <- Your auction #63 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T15:56:45.743713400  user#6 <- Auction #63 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T15:56:45.880663400  user#5 <- New bid on #64 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:46.227755900  user#6 <- YOU WON auction #64 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T15:56:46.244333500  user#5 <- Your auction #64 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:56:47.533970800  user#5 <- New bid on #65 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:56:47.868852100  user#5 <- Your auction #65 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T15:56:47.882316100  user#6 <- Auction #65 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T15:58:32.678837200  user#5 <- New bid on #66 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:33.722970600  user#5 <- New bid on #67 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T15:58:33.737969500  user#6 <- You were OUTBID on #67 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T15:58:33.742969700  user#5 <- New bid on #67 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T15:58:33.750973700  user#7 <- You were OUTBID on #67 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T15:58:33.757336500  user#5 <- New bid on #67 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T15:58:33.784142900  user#5 <- New bid on #68 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:58:33.798667600  user#6 <- You were OUTBID on #68 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:33.804677900  user#5 <- New bid on #68 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:33.810674600  user#7 <- You were OUTBID on #68 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T15:58:33.815995  user#5 <- New bid on #68 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T15:58:33.845962100  user#5 <- New bid on #69 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:58:33.913489600  user#5 <- New bid on #70 (Console Test5): Rs. 18,000 by test_bidder_b.
+2026-11-24T15:58:33.920496900  user#7 <- You were OUTBID on #70 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T15:58:33.927500600  user#5 <- New bid on #70 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T15:58:34.024341600  user#5 <- New bid on #72 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:58:34.043345800  user#6 <- You were OUTBID on #72 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:34.049349300  user#5 <- New bid on #72 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:34.949747400  user#5 <- New bid on #73 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:34.970997500  user#5 <- New bid on #74 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T15:58:35.008547300  user#5 <- New bid on #75 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:58:35.031474500  user#6 <- YOU WON auction #75 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T15:58:35.039224900  user#5 <- Your auction #75 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:58:35.085194800  user#5 <- New bid on #76 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T15:58:35.100894  user#7 <- YOU WON auction #76 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T15:58:35.106901400  user#5 <- Your auction #76 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T15:58:35.149240300  user#5 <- New bid on #77 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:35.179639900  user#5 <- Your auction #71 (Expired Item) ended with no bids.
+2026-11-24T15:58:37.024992100  user#6 <- YOU WON auction #77 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T15:58:37.034994700  user#5 <- Your auction #77 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:58:38.741090800  user#5 <- New bid on #78 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:38.763092800  user#6 <- You were OUTBID on #78 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:38.770097400  user#5 <- New bid on #78 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:38.779091500  user#7 <- YOU WON auction #78 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T15:58:38.786100  user#5 <- Your auction #78 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:58:38.824059100  user#5 <- Your auction #79 (StopNoBids Test13) ended with no bids.
+2026-11-24T15:58:38.916446100  user#5 <- New bid on #81 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:38.965353300  user#5 <- New bid on #82 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:38.999121200  user#6 <- You were OUTBID on #82 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:39.006643  user#5 <- New bid on #82 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:39.013642  user#5 <- Your auction #82 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:58:39.018641100  user#7 <- Auction #82 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:58:39.025640200  user#6 <- Auction #82 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:58:39.595135300  user#5 <- New bid on #83 (SimulBidStop Test17): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:39.599135600  user#6 <- You were OUTBID on #83 (SimulBidStop Test17). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:39.604648  user#7 <- You were OUTBID on #83 (SimulBidStop Test17). New highest: Rs. 18,000 by test_bidder_c.
+2026-11-24T15:58:39.605648300  user#5 <- New bid on #83 (SimulBidStop Test17): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:58:39.612648400  user#5 <- New bid on #83 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T15:58:39.615647200  user#8 <- YOU WON auction #83 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T15:58:39.622646700  user#5 <- Your auction #83 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T15:58:39.646039700  user#5 <- New bid on #84 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:39.659040700  user#6 <- YOU WON auction #84 (SimulCancelClose Test18) for Rs. 12,000!
+2026-11-24T15:58:39.664039800  user#5 <- Your auction #84 (SimulCancelClose Test18) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:58:39.694074100  user#5 <- New bid on #85 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:40.013444800  user#6 <- YOU WON auction #85 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T15:58:40.018444500  user#5 <- Your auction #85 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:58:41.253291900  user#5 <- New bid on #86 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:58:41.571652800  user#5 <- Your auction #86 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T15:58:41.577753300  user#6 <- Auction #86 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T15:59:17.836372600  user#5 <- New bid on #87 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:18.871717400  user#5 <- New bid on #88 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T15:59:18.883724200  user#6 <- You were OUTBID on #88 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T15:59:18.889723800  user#5 <- New bid on #88 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T15:59:18.899715900  user#7 <- You were OUTBID on #88 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T15:59:18.904166500  user#5 <- New bid on #88 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T15:59:18.927055700  user#5 <- New bid on #89 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:59:18.938055100  user#6 <- You were OUTBID on #89 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:18.943071800  user#5 <- New bid on #89 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:18.946081  user#7 <- You were OUTBID on #89 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T15:59:18.950498600  user#5 <- New bid on #89 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T15:59:18.973016200  user#5 <- New bid on #90 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:59:19.007254300  user#5 <- New bid on #91 (Console Test5): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:19.011256100  user#7 <- You were OUTBID on #91 (Console Test5). New highest: Rs. 20,000 by test_bidder_d.
+2026-11-24T15:59:19.017255200  user#5 <- New bid on #91 (Console Test5): Rs. 20,000 by test_bidder_d.
+2026-11-24T15:59:19.022256200  user#9 <- You were OUTBID on #91 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T15:59:19.027103700  user#5 <- New bid on #91 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T15:59:19.068047800  user#5 <- New bid on #93 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T15:59:19.079037300  user#6 <- You were OUTBID on #93 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:19.083044300  user#5 <- New bid on #93 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:20.080772100  user#5 <- New bid on #94 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:20.137986800  user#5 <- New bid on #95 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T15:59:20.233276100  user#5 <- New bid on #96 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T15:59:20.281146  user#6 <- YOU WON auction #96 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T15:59:20.296917100  user#5 <- Your auction #96 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T15:59:20.407093  user#5 <- New bid on #97 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T15:59:20.439305800  user#7 <- YOU WON auction #97 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T15:59:20.455066300  user#5 <- Your auction #97 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T15:59:20.554196400  user#5 <- New bid on #98 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:20.613411700  user#5 <- Your auction #92 (Expired Item) ended with no bids.
+2026-11-24T15:59:23.016245300  user#6 <- YOU WON auction #98 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T15:59:23.031964800  user#5 <- Your auction #98 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:59:24.183933800  user#5 <- New bid on #99 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:24.222179900  user#6 <- You were OUTBID on #99 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:24.231598600  user#5 <- New bid on #99 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:24.273070900  user#7 <- YOU WON auction #99 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T15:59:24.279865  user#5 <- Your auction #99 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T15:59:24.373060300  user#5 <- Your auction #100 (StopNoBids Test13) ended with no bids.
+2026-11-24T15:59:24.500449700  user#5 <- New bid on #102 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:24.579580300  user#5 <- New bid on #103 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:24.641151500  user#6 <- You were OUTBID on #103 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:24.656943400  user#5 <- New bid on #103 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:24.656943400  user#5 <- Your auction #103 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:59:24.673682300  user#7 <- Auction #103 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:59:24.680249400  user#6 <- Auction #103 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T15:59:25.317903600  user#5 <- New bid on #104 (SimulBidStop Test17): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:25.333606600  user#6 <- You were OUTBID on #104 (SimulBidStop Test17). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:25.333606600  user#7 <- You were OUTBID on #104 (SimulBidStop Test17). New highest: Rs. 18,000 by test_bidder_c.
+2026-11-24T15:59:25.333606600  user#5 <- New bid on #104 (SimulBidStop Test17): Rs. 15,000 by test_bidder_b.
+2026-11-24T15:59:25.349356600  user#5 <- New bid on #104 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T15:59:25.349356600  user#8 <- YOU WON auction #104 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T15:59:25.376121200  user#5 <- Your auction #104 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T15:59:25.444241400  user#5 <- New bid on #105 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:25.476487200  user#5 <- Your auction #105 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T15:59:25.498427800  user#6 <- Auction #105 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T15:59:25.556378500  user#5 <- New bid on #106 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:25.912307900  user#6 <- YOU WON auction #106 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T15:59:25.912307900  user#5 <- Your auction #106 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T15:59:27.188270900  user#5 <- New bid on #107 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T15:59:27.521408800  user#5 <- Your auction #107 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T15:59:27.553488  user#6 <- Auction #107 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:01:21.359967400  user#5 <- New bid on #108 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:22.391125900  user#5 <- New bid on #109 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T16:01:22.403126200  user#6 <- You were OUTBID on #109 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T16:01:22.408126200  user#5 <- New bid on #109 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T16:01:22.415126  user#7 <- You were OUTBID on #109 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T16:01:22.419663900  user#5 <- New bid on #109 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T16:01:22.440059800  user#5 <- New bid on #110 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:01:22.450059900  user#6 <- You were OUTBID on #110 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:22.454061200  user#5 <- New bid on #110 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:22.459061100  user#7 <- You were OUTBID on #110 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T16:01:22.462820100  user#5 <- New bid on #110 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T16:01:22.482250700  user#5 <- New bid on #111 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:01:22.519055500  user#5 <- New bid on #112 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T16:01:22.579107700  user#5 <- New bid on #114 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:01:22.593418900  user#6 <- You were OUTBID on #114 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:22.599414200  user#5 <- New bid on #114 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:23.474374200  user#5 <- New bid on #115 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:23.489047600  user#5 <- New bid on #116 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T16:01:23.516744200  user#5 <- New bid on #117 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:01:23.532745200  user#6 <- YOU WON auction #117 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T16:01:23.538745400  user#5 <- Your auction #117 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T16:01:23.570176500  user#5 <- New bid on #118 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T16:01:23.583680600  user#7 <- YOU WON auction #118 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T16:01:23.589509800  user#5 <- Your auction #118 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T16:01:23.619033100  user#5 <- New bid on #119 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:23.638030600  user#5 <- Your auction #113 (Expired Item) ended with no bids.
+2026-11-24T16:01:26.037391700  user#6 <- YOU WON auction #119 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T16:01:26.044402300  user#5 <- Your auction #119 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:01:27.172426500  user#5 <- New bid on #120 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:27.181762500  user#6 <- You were OUTBID on #120 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:27.186767900  user#5 <- New bid on #120 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:27.193767200  user#7 <- YOU WON auction #120 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T16:01:27.197767200  user#5 <- Your auction #120 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:01:27.222704400  user#5 <- Your auction #121 (StopNoBids Test13) ended with no bids.
+2026-11-24T16:01:27.275753400  user#5 <- New bid on #123 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:27.305852900  user#5 <- New bid on #124 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:27.331855900  user#6 <- You were OUTBID on #124 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:27.336858  user#5 <- New bid on #124 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:27.340859300  user#5 <- Your auction #124 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:01:27.345369900  user#7 <- Auction #124 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:01:27.350369700  user#6 <- Auction #124 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:01:27.900582300  user#5 <- New bid on #125 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T16:01:27.910402300  user#8 <- YOU WON auction #125 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T16:01:27.914810600  user#5 <- Your auction #125 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T16:01:27.935671700  user#5 <- New bid on #126 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:27.943665500  user#5 <- Your auction #126 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:01:27.948256700  user#6 <- Auction #126 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:01:27.963833100  user#5 <- New bid on #127 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:28.289212100  user#6 <- YOU WON auction #127 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T16:01:28.298216300  user#5 <- Your auction #127 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:01:29.541441500  user#5 <- New bid on #128 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:29.861835700  user#5 <- Your auction #128 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:01:29.871070300  user#6 <- Auction #128 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:01:43.089769100  user#5 <- New bid on #129 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:44.134627200  user#5 <- New bid on #130 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T16:01:44.145777200  user#6 <- You were OUTBID on #130 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T16:01:44.151777600  user#5 <- New bid on #130 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T16:01:44.156855800  user#7 <- You were OUTBID on #130 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T16:01:44.161895300  user#5 <- New bid on #130 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T16:01:44.182403500  user#5 <- New bid on #131 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:01:44.192913600  user#6 <- You were OUTBID on #131 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:44.196913700  user#5 <- New bid on #131 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:44.200913100  user#7 <- You were OUTBID on #131 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T16:01:44.210197600  user#5 <- New bid on #131 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T16:01:44.228552900  user#5 <- New bid on #132 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:01:44.263393300  user#5 <- New bid on #133 (Console Test5): Rs. 20,000 by test_bidder_d.
+2026-11-24T16:01:44.268391500  user#9 <- You were OUTBID on #133 (Console Test5). New highest: Rs. 25,000 by test_bidder_a.
+2026-11-24T16:01:44.273392200  user#6 <- You were OUTBID on #133 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T16:01:44.275392500  user#5 <- New bid on #133 (Console Test5): Rs. 25,000 by test_bidder_a.
+2026-11-24T16:01:44.278392700  user#5 <- New bid on #133 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T16:01:44.327320600  user#5 <- New bid on #135 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:01:44.336315900  user#6 <- You were OUTBID on #135 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:44.341325200  user#5 <- New bid on #135 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:45.240475400  user#5 <- New bid on #136 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:45.255476400  user#5 <- New bid on #137 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T16:01:45.280468100  user#5 <- New bid on #138 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:01:45.300468700  user#6 <- YOU WON auction #138 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T16:01:45.304484  user#5 <- Your auction #138 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T16:01:45.331297500  user#5 <- New bid on #139 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T16:01:45.342304900  user#7 <- YOU WON auction #139 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T16:01:45.347310300  user#5 <- Your auction #139 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T16:01:45.370573  user#5 <- New bid on #140 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:45.389574100  user#5 <- Your auction #134 (Expired Item) ended with no bids.
+2026-11-24T16:01:47.024669500  user#6 <- YOU WON auction #140 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T16:01:47.031673  user#5 <- Your auction #140 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:01:48.920360200  user#5 <- New bid on #141 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:48.930487100  user#6 <- You were OUTBID on #141 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:48.935496100  user#5 <- New bid on #141 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:48.943494200  user#7 <- YOU WON auction #141 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T16:01:48.948493900  user#5 <- Your auction #141 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:01:48.983039900  user#5 <- Your auction #142 (StopNoBids Test13) ended with no bids.
+2026-11-24T16:01:49.027319200  user#5 <- New bid on #144 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:49.054157100  user#5 <- New bid on #145 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:49.078776300  user#6 <- You were OUTBID on #145 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:49.082777  user#5 <- New bid on #145 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:01:49.086772700  user#5 <- Your auction #145 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:01:49.089772500  user#7 <- Auction #145 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:01:49.094784700  user#6 <- Auction #145 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:01:49.669943300  user#5 <- New bid on #146 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T16:01:49.679938800  user#8 <- YOU WON auction #146 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T16:01:49.683941  user#5 <- Your auction #146 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T16:01:49.707813600  user#5 <- New bid on #147 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:49.715814600  user#5 <- Your auction #147 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:01:49.721506200  user#6 <- Auction #147 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:01:49.739532400  user#5 <- New bid on #148 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:50.057814100  user#6 <- YOU WON auction #148 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T16:01:50.062805600  user#5 <- Your auction #148 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:01:51.296600900  user#5 <- New bid on #149 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:01:51.612466500  user#5 <- Your auction #149 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:01:51.618661500  user#6 <- Auction #149 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:02:35.722371900  user#5 <- New bid on #150 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:36.774986400  user#5 <- New bid on #151 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T16:02:36.786987400  user#6 <- You were OUTBID on #151 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T16:02:36.796989600  user#5 <- New bid on #151 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T16:02:36.810986  user#7 <- You were OUTBID on #151 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T16:02:36.817043700  user#5 <- New bid on #151 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T16:02:36.843778400  user#5 <- New bid on #152 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:02:36.854777600  user#6 <- You were OUTBID on #152 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:36.859778700  user#5 <- New bid on #152 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:36.865290100  user#7 <- You were OUTBID on #152 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T16:02:36.869993100  user#5 <- New bid on #152 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T16:02:36.894499100  user#5 <- New bid on #153 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:02:36.938373100  user#5 <- New bid on #154 (Console Test5): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:36.943603900  user#7 <- You were OUTBID on #154 (Console Test5). New highest: Rs. 20,000 by test_bidder_d.
+2026-11-24T16:02:36.949608200  user#5 <- New bid on #154 (Console Test5): Rs. 20,000 by test_bidder_d.
+2026-11-24T16:02:36.954609100  user#9 <- You were OUTBID on #154 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T16:02:36.961035  user#5 <- New bid on #154 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T16:02:37.015245500  user#5 <- New bid on #156 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:02:37.028060500  user#6 <- You were OUTBID on #156 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:37.034059200  user#5 <- New bid on #156 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:37.910991  user#5 <- New bid on #157 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:37.929991100  user#5 <- New bid on #158 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T16:02:37.958896200  user#5 <- New bid on #159 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:02:37.977408  user#6 <- YOU WON auction #159 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T16:02:37.982409100  user#5 <- Your auction #159 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T16:02:38.016326700  user#5 <- New bid on #160 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T16:02:38.029868500  user#7 <- YOU WON auction #160 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T16:02:38.035867500  user#5 <- Your auction #160 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T16:02:38.064799100  user#5 <- New bid on #161 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:38.085798700  user#5 <- Your auction #155 (Expired Item) ended with no bids.
+2026-11-24T16:02:40.017161600  user#6 <- YOU WON auction #161 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T16:02:40.021161300  user#5 <- Your auction #161 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:02:41.607782700  user#5 <- New bid on #162 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:41.619783  user#6 <- You were OUTBID on #162 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:41.624783400  user#5 <- New bid on #162 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:41.630782800  user#7 <- YOU WON auction #162 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T16:02:41.635784800  user#5 <- Your auction #162 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:02:41.665547  user#5 <- Your auction #163 (StopNoBids Test13) ended with no bids.
+2026-11-24T16:02:41.707919600  user#5 <- New bid on #165 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:41.734332400  user#5 <- New bid on #166 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:41.759595  user#6 <- You were OUTBID on #166 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:41.764586100  user#5 <- New bid on #166 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:02:41.768615800  user#5 <- Your auction #166 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:02:41.772616600  user#7 <- Auction #166 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:02:41.776987200  user#6 <- Auction #166 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:02:42.340611700  user#5 <- New bid on #167 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T16:02:42.351691300  user#8 <- YOU WON auction #167 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T16:02:42.356699800  user#5 <- Your auction #167 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T16:02:42.378356100  user#5 <- New bid on #168 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:42.386357600  user#5 <- Your auction #168 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:02:42.390687800  user#6 <- Auction #168 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:02:42.407729200  user#5 <- New bid on #169 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:42.728068  user#6 <- YOU WON auction #169 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T16:02:42.733617500  user#5 <- Your auction #169 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:02:43.959081500  user#5 <- New bid on #170 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:02:44.273025200  user#5 <- Your auction #170 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:02:44.279025100  user#6 <- Auction #170 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:03:24.980861100  user#5 <- New bid on #171 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:26.011844200  user#5 <- New bid on #172 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T16:03:26.024322800  user#6 <- You were OUTBID on #172 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T16:03:26.030322  user#5 <- New bid on #172 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T16:03:26.038328500  user#7 <- You were OUTBID on #172 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T16:03:26.045848200  user#5 <- New bid on #172 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T16:03:26.068360900  user#5 <- New bid on #173 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:03:26.082378900  user#6 <- You were OUTBID on #173 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:26.087849800  user#5 <- New bid on #173 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:26.092179400  user#7 <- You were OUTBID on #173 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T16:03:26.097911600  user#5 <- New bid on #173 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T16:03:26.122688900  user#5 <- New bid on #174 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:03:26.162941700  user#5 <- New bid on #175 (Console Test5): Rs. 18,000 by test_bidder_b.
+2026-11-24T16:03:26.170094300  user#7 <- You were OUTBID on #175 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T16:03:26.176095500  user#5 <- New bid on #175 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T16:03:26.239361  user#5 <- New bid on #177 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:03:26.252383400  user#6 <- You were OUTBID on #177 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:26.257380500  user#5 <- New bid on #177 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:27.122998600  user#5 <- New bid on #178 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:27.138318300  user#5 <- New bid on #179 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T16:03:27.165632  user#5 <- New bid on #180 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:03:27.180707  user#6 <- YOU WON auction #180 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T16:03:27.185706700  user#5 <- Your auction #180 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T16:03:27.214241400  user#5 <- New bid on #181 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T16:03:27.227244900  user#7 <- YOU WON auction #181 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T16:03:27.233245200  user#5 <- Your auction #181 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T16:03:27.259535  user#5 <- New bid on #182 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:27.279042300  user#5 <- Your auction #176 (Expired Item) ended with no bids.
+2026-11-24T16:03:29.030014600  user#6 <- YOU WON auction #182 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T16:03:29.035014  user#5 <- Your auction #182 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:03:30.840879700  user#5 <- New bid on #183 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:30.872046100  user#6 <- You were OUTBID on #183 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:30.887964500  user#5 <- New bid on #183 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:30.903821100  user#7 <- YOU WON auction #183 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T16:03:30.919556700  user#5 <- Your auction #183 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:03:31.011709400  user#5 <- Your auction #184 (StopNoBids Test13) ended with no bids.
+2026-11-24T16:03:31.155663700  user#5 <- New bid on #186 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:31.253988200  user#5 <- New bid on #187 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:31.336448300  user#6 <- You were OUTBID on #187 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:31.350366  user#5 <- New bid on #187 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:31.364161900  user#5 <- Your auction #187 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:03:31.373687400  user#7 <- Auction #187 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:03:31.379142600  user#6 <- Auction #187 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:03:32.016753300  user#5 <- New bid on #188 (SimulBidStop Test17): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:03:32.016753300  user#7 <- You were OUTBID on #188 (SimulBidStop Test17). New highest: Rs. 18,000 by test_bidder_c.
+2026-11-24T16:03:32.030506600  user#5 <- New bid on #188 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T16:03:32.037386500  user#8 <- YOU WON auction #188 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T16:03:32.049788300  user#5 <- Your auction #188 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T16:03:32.093309300  user#5 <- New bid on #189 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:32.116191200  user#5 <- Your auction #189 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:03:32.125869  user#6 <- Auction #189 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:03:32.155370100  user#5 <- New bid on #190 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:32.505936800  user#6 <- YOU WON auction #190 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T16:03:32.517962200  user#5 <- Your auction #190 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:03:33.814933400  user#5 <- New bid on #191 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:03:34.147694100  user#5 <- Your auction #191 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:03:34.160538900  user#6 <- Auction #191 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:06:41.095083700  user#7 <- YOU WON auction #53 (Item B Test8) for Rs. 25,000!
+2026-11-24T16:06:41.111002600  user#5 <- Your auction #53 (Item B Test8) SOLD to test_bidder_b for Rs. 25,000.
+2026-11-24T16:06:41.174841900  user#6 <- YOU WON auction #52 (Item A Test8) for Rs. 12,000!
+2026-11-24T16:06:41.190902200  user#5 <- Your auction #52 (Item A Test8) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:33:07.884375700  user#5 <- New bid on #192 (Laptop Test1): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:08.930423500  user#5 <- New bid on #193 (Smartphone Test2): Rs. 6,000 by test_bidder_a.
+2026-11-24T16:33:08.951422700  user#6 <- You were OUTBID on #193 (Smartphone Test2). New highest: Rs. 7,000 by test_bidder_b.
+2026-11-24T16:33:08.956423800  user#5 <- New bid on #193 (Smartphone Test2): Rs. 7,000 by test_bidder_b.
+2026-11-24T16:33:08.966423500  user#7 <- You were OUTBID on #193 (Smartphone Test2). New highest: Rs. 8,000 by test_bidder_c.
+2026-11-24T16:33:08.973987100  user#5 <- New bid on #193 (Smartphone Test2): Rs. 8,000 by test_bidder_c.
+2026-11-24T16:33:09.015135  user#5 <- New bid on #194 (Camera Test3): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:33:09.034135900  user#6 <- You were OUTBID on #194 (Camera Test3). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:09.041136700  user#5 <- New bid on #194 (Camera Test3): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:09.048137300  user#7 <- You were OUTBID on #194 (Camera Test3). New highest: Rs. 20,000 by test_bidder_a.
+2026-11-24T16:33:09.053901200  user#5 <- New bid on #194 (Camera Test3): Rs. 20,000 by test_bidder_a.
+2026-11-24T16:33:09.077467700  user#5 <- New bid on #195 (Watch Test4): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:33:09.119542100  user#5 <- New bid on #196 (Console Test5): Rs. 25,000 by test_bidder_a.
+2026-11-24T16:33:09.131540800  user#6 <- You were OUTBID on #196 (Console Test5). New highest: Rs. 30,000 by test_bidder_c.
+2026-11-24T16:33:09.136541100  user#5 <- New bid on #196 (Console Test5): Rs. 30,000 by test_bidder_c.
+2026-11-24T16:33:09.195047600  user#5 <- New bid on #198 (Tablet Test7): Rs. 11,000 by test_bidder_a.
+2026-11-24T16:33:09.209564600  user#6 <- You were OUTBID on #198 (Tablet Test7). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:09.214561300  user#5 <- New bid on #198 (Tablet Test7): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:10.166191600  user#5 <- New bid on #199 (Item A Test8): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:10.208884100  user#5 <- New bid on #200 (Item B Test8): Rs. 25,000 by test_bidder_b.
+2026-11-24T16:33:10.281711700  user#5 <- New bid on #201 (SimulClose Test9): Rs. 15,000 by test_bidder_a.
+2026-11-24T16:33:10.328623500  user#6 <- YOU WON auction #201 (SimulClose Test9) for Rs. 15,000!
+2026-11-24T16:33:10.338786600  user#5 <- Your auction #201 (SimulClose Test9) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T16:33:10.464996200  user#5 <- New bid on #202 (ManualClose Test10): Rs. 10,000 by test_bidder_b.
+2026-11-24T16:33:10.499520500  user#7 <- YOU WON auction #202 (ManualClose Test10) for Rs. 10,000!
+2026-11-24T16:33:10.522738800  user#5 <- Your auction #202 (ManualClose Test10) SOLD to test_bidder_b for Rs. 10,000.
+2026-11-24T16:33:10.611322300  user#5 <- New bid on #203 (SchedulerAuto Test11): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:10.665034500  user#5 <- Your auction #197 (Expired Item) ended with no bids.
+2026-11-24T16:33:13.044422200  user#6 <- YOU WON auction #203 (SchedulerAuto Test11) for Rs. 12,000!
+2026-11-24T16:33:13.057491300  user#5 <- Your auction #203 (SchedulerAuto Test11) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:33:14.241952200  user#5 <- New bid on #204 (StopEarly Test12): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:14.270910  user#6 <- You were OUTBID on #204 (StopEarly Test12). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:14.282954400  user#5 <- New bid on #204 (StopEarly Test12): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:14.298867  user#7 <- YOU WON auction #204 (StopEarly Test12) for Rs. 15,000!
+2026-11-24T16:33:14.310408  user#5 <- Your auction #204 (StopEarly Test12) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:33:14.380070400  user#5 <- Your auction #205 (StopNoBids Test13) ended with no bids.
+2026-11-24T16:33:14.486437  user#5 <- New bid on #207 (CannotDelete Test15): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:14.554710200  user#5 <- New bid on #208 (AdminCancel Test16): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:14.625223700  user#6 <- You were OUTBID on #208 (AdminCancel Test16). New highest: Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:14.659794  user#5 <- New bid on #208 (AdminCancel Test16): Rs. 15,000 by test_bidder_b.
+2026-11-24T16:33:14.674489  user#5 <- Your auction #208 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:33:14.692917100  user#7 <- Auction #208 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:33:14.712454900  user#6 <- Auction #208 (AdminCancel Test16) was cancelled by an administrator.
+2026-11-24T16:33:15.386647300  user#5 <- New bid on #209 (SimulBidStop Test17): Rs. 18,000 by test_bidder_c.
+2026-11-24T16:33:15.407504300  user#8 <- YOU WON auction #209 (SimulBidStop Test17) for Rs. 18,000!
+2026-11-24T16:33:15.415449  user#5 <- Your auction #209 (SimulBidStop Test17) SOLD to test_bidder_c for Rs. 18,000.
+2026-11-24T16:33:15.467832700  user#5 <- New bid on #210 (SimulCancelClose Test18): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:15.489206900  user#5 <- Your auction #210 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:33:15.498053100  user#6 <- Auction #210 (SimulCancelClose Test18) was cancelled by an administrator.
+2026-11-24T16:33:15.544266100  user#5 <- New bid on #211 (WatcherDetectStop Test19A): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:15.887968300  user#6 <- YOU WON auction #211 (WatcherDetectStop Test19A) for Rs. 12,000!
+2026-11-24T16:33:15.898968700  user#5 <- Your auction #211 (WatcherDetectStop Test19A) SOLD to test_bidder_a for Rs. 12,000.
+2026-11-24T16:33:17.170681300  user#5 <- New bid on #212 (WatcherDetectCancel Test19B): Rs. 12,000 by test_bidder_a.
+2026-11-24T16:33:17.525247500  user#5 <- Your auction #212 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:33:17.532247800  user#6 <- Auction #212 (WatcherDetectCancel Test19B) was cancelled by an administrator.
+2026-11-24T16:43:07.053877700  user#7 <- YOU WON auction #192 (Laptop Test1) for Rs. 15,000!
+2026-11-24T16:43:07.063044  user#5 <- Your auction #192 (Laptop Test1) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:43:09.035923300  user#8 <- YOU WON auction #193 (Smartphone Test2) for Rs. 8,000!
+2026-11-24T16:43:09.041922100  user#5 <- Your auction #193 (Smartphone Test2) SOLD to test_bidder_c for Rs. 8,000.
+2026-11-24T16:43:09.055432800  user#6 <- YOU WON auction #195 (Watch Test4) for Rs. 15,000!
+2026-11-24T16:43:09.060432400  user#5 <- Your auction #195 (Watch Test4) SOLD to test_bidder_a for Rs. 15,000.
+2026-11-24T16:43:09.073431900  user#8 <- YOU WON auction #196 (Console Test5) for Rs. 30,000!
+2026-11-24T16:43:09.078431600  user#5 <- Your auction #196 (Console Test5) SOLD to test_bidder_c for Rs. 30,000.
+2026-11-24T16:43:09.088432500  user#7 <- YOU WON auction #198 (Tablet Test7) for Rs. 15,000!
+2026-11-24T16:43:09.093431900  user#5 <- Your auction #198 (Tablet Test7) SOLD to test_bidder_b for Rs. 15,000.
+2026-11-24T16:43:09.102432700  user#6 <- YOU WON auction #194 (Camera Test3) for Rs. 20,000!
+2026-11-24T16:43:09.106444200  user#5 <- Your auction #194 (Camera Test3) SOLD to test_bidder_a for Rs. 20,000.
+2026-11-24T16:43:10.017090900  user#7 <- YOU WON auction #200 (Item B Test8) for Rs. 25,000!
+2026-11-24T16:43:10.024093900  user#5 <- Your auction #200 (Item B Test8) SOLD to test_bidder_b for Rs. 25,000.
+2026-11-24T16:43:10.046628700  user#6 <- YOU WON auction #199 (Item A Test8) for Rs. 12,000!
+2026-11-24T16:43:10.054662300  user#5 <- Your auction #199 (Item A Test8) SOLD to test_bidder_a for Rs. 12,000.

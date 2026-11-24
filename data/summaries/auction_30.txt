@@ -1,0 +1,11 @@
+AUCTION SUMMARY #30
+========================================
+Product       : Laptop Test1 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 15:20:19 to 24-Nov 15:31:19
+Total bids    : 1
+WINNER        : test_bidder_b at Rs. 15,000
+
+Bid history (highest first):
+  24-Nov 15:21:19  test_bidder_b  Rs. 15,000

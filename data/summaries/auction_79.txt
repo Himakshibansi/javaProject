@@ -1,0 +1,10 @@
+AUCTION SUMMARY #79
+========================================
+Product       : StopNoBids Test13 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 15:57:39 to 24-Nov 16:13:39
+Total bids    : 0
+WINNER        : none (no bids)
+
+Bid history (highest first):

@@ -1,0 +1,11 @@
+AUCTION SUMMARY #85
+========================================
+Product       : WatcherDetectStop Test19A (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 15:57:40 to 24-Nov 16:13:40
+Total bids    : 1
+WINNER        : test_bidder_a at Rs. 12,000
+
+Bid history (highest first):
+  24-Nov 15:58:39  test_bidder_a  Rs. 12,000
