@@ -1,0 +1,13 @@
+AUCTION SUMMARY #193
+========================================
+Product       : Smartphone Test2 (Books)
+Seller        : test_seller
+Starting price: Rs. 5,000
+Ran from      : 24-Nov 16:32:09 to 24-Nov 16:43:09
+Total bids    : 3
+WINNER        : test_bidder_c at Rs. 8,000
+
+Bid history (highest first):
+  24-Nov 16:33:08  test_bidder_c  Rs. 8,000
+  24-Nov 16:33:08  test_bidder_b  Rs. 7,000
+  24-Nov 16:33:08  test_bidder_a  Rs. 6,000

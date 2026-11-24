@@ -1,4 +1,4 @@
-# BidSphere - Real-Time Auction System (Core Java + JDBC + MySQL)
+# BidMatrix - Real-Time Auction System (Core Java + JDBC + MySQL)
 
 ## 1. One-time setup
 1. Install JDK 11 or newer (17 recommended) and MySQL 8.

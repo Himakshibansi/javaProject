@@ -1,0 +1,14 @@
+AUCTION SUMMARY #6
+========================================
+Product       : Console Test5 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 14:53:12 to 24-Nov 15:04:12
+Total bids    : 4
+WINNER        : test_bidder_c at Rs. 30,000
+
+Bid history (highest first):
+  24-Nov 14:54:12  test_bidder_c  Rs. 30,000
+  24-Nov 14:54:12  test_bidder_a  Rs. 25,000
+  24-Nov 14:54:12  test_bidder_d  Rs. 20,000
+  24-Nov 14:54:12  test_bidder_b  Rs. 15,000

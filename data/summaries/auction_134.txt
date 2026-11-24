@@ -1,0 +1,10 @@
+AUCTION SUMMARY #134
+========================================
+Product       : Expired Item (Books)
+Seller        : test_seller
+Starting price: Rs. 5,000
+Ran from      : 24-Nov 15:51:44 to 24-Nov 16:00:44
+Total bids    : 0
+WINNER        : none (no bids)
+
+Bid history (highest first):

@@ -1,0 +1,12 @@
+AUCTION SUMMARY #183
+========================================
+Product       : StopEarly Test12 (Books)
+Seller        : test_seller
+Starting price: Rs. 10,000
+Ran from      : 24-Nov 16:02:31 to 24-Nov 16:18:31
+Total bids    : 2
+WINNER        : test_bidder_b at Rs. 15,000
+
+Bid history (highest first):
+  24-Nov 16:03:30  test_bidder_b  Rs. 15,000
+  24-Nov 16:03:30  test_bidder_a  Rs. 12,000
