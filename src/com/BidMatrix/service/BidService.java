@@ -109,6 +109,7 @@ public class BidService {
                 if (bidderId == a.getHighestBidderId()) {
                     throw new BidRejectedException("You are already the highest bidder.");
                 }
+                // Explain why is it used
                 long minAllowed = a.getMinimumNextBid();
                 if (amount < minAllowed) {
                     throw new BidRejectedException("Bid too low. Minimum allowed right now is " + minAllowed + ".");
