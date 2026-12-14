@@ -497,4 +497,68 @@ public class AuctionService {
         }
         return sb.toString();
     }
+    public boolean closeAuctionAgain(int auctionId) {
+        boolean closedByUs = false;
+
+        try (Connection con = DBConnection.getConnection()) {
+            con.setAutoCommit(false);
+            try {
+                // 1. Lock the auction row in MySQL
+                Optional<Auction> opt = auctionDao.findByIdForUpdate(con, auctionId);
+                if (opt.isEmpty()) {
+                    con.rollback();
+                    return false;
+                }
+
+                Auction a = opt.get();
+
+                // 2. Check if already closed or cancelled
+                if (a.getStatus() == AuctionStatus.CLOSED || a.getStatus() == AuctionStatus.CANCELLED) {
+                    con.commit();
+                    manager.find(auctionId).ifPresent(LiveAuction::updateClosed);
+                    manager.remove(auctionId);
+                    return false;
+                }
+
+                // 3. The auction is ACTIVE / SCHEDULED: mark CLOSED and record result
+                auctionDao.updateStatus(con, auctionId, AuctionStatus.CLOSED);
+                resultDao.insert(con, auctionId, a.getHighestBidderId(), a.getHighestBid(), LocalDateTime.now());
+
+                con.commit();
+                closedByUs = true;
+
+            } catch (SQLException e) {
+                try {
+                    con.rollback();
+                } catch (SQLException rollbackEx) {
+                    // ignore rollback exception
+                }
+
+                // If duplicate entry on auction_results, another terminal committed right before us
+                if (e.getErrorCode() == 1062 || (e.getMessage() != null && e.getMessage().contains("Duplicate entry"))) {
+                    manager.find(auctionId).ifPresent(LiveAuction::updateClosed);
+                    manager.remove(auctionId);
+                    return false;
+                }
+
+                // Genuine database failure: log meaningful context and rethrow
+                System.err.println("[AuctionService] Genuine database failure while closing auction #"
+                        + auctionId + ": " + e.getMessage());
+                throw new DatabaseException("Could not close auction #" + auctionId + " due to database error", e);
+            }
+        } catch (SQLException e) {
+            System.err.println("[AuctionService] Could not obtain database connection to close auction #"
+                    + auctionId + ": " + e.getMessage());
+            throw new DatabaseException("Could not connect to database to close auction #" + auctionId, e);
+        }
+
+        if (closedByUs) {
+            manager.find(auctionId).ifPresent(LiveAuction::updateClosed);
+            manager.remove(auctionId);
+            announceResult(auctionId);
+            return true;
+        }
+
+        return false;
+    }
 }

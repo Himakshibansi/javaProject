@@ -184,6 +184,6 @@ public class AuctionWatcher implements Runnable {
             scheduler.shutdownNow();
         }
     }
-
+   
     public boolean isRunning() { return running; }
 }

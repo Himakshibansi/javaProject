@@ -35,4 +35,13 @@ public final class Formatter {
         for (int i = 0; i < length; i++) sb.append(ch);
         return sb.toString();
     }
+
+    public static String isValidName(String name) {
+        if(name.startsWith("Mrs.") || name.startsWith("Mr.")){
+            name = name.substring(4);
+        }
+        isValidName(name);
+        
+        return name ;
+    }
 }
