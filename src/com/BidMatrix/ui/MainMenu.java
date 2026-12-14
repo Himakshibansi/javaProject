@@ -18,14 +18,14 @@ public class MainMenu {
     public void run() {
         while (true) {
             io.println();
-            io.println("============================================================");
-            io.println("                 BidMatrix  -  Live Auctions");
-            io.println("============================================================");
-            io.println("  1. Login as BIDDER   (buy: browse and bid on auctions)");
-            io.println("  2. Login as SELLER   (sell: list products and run auctions)");
-            io.println("  3. Login as ADMIN");
-            io.println("  4. Register a new account");
-            io.println("  0. Exit");
+            io.println("==============================================================");
+            io.println("                  BidMatrix  -  Live Auctions");
+            io.println("==============================================================");
+            io.println("  1) Login as BIDDER   (buy: browse and bid on auctions)");
+            io.println("  2) Login as SELLER   (sell: list products and run auctions)");
+            io.println("  3) Login as ADMIN");
+            io.println("  4) Register a new account");
+            io.println("  0) Exit");
             switch (io.readInt("  Choice: ", 0, 4)) {
                 case 1: login(Role.BIDDER); break;
                 case 2: login(Role.SELLER); break;
