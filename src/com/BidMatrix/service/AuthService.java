@@ -37,6 +37,7 @@ public class AuthService {
                     + ", not " + expectedRole + ".");
         }
         if (!user.isActive()) throw new AuthenticationException("This account has been deactivated by an admin.");
+        int a=0;
         return user;
     }
 }
