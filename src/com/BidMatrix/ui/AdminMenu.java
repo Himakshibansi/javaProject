@@ -190,4 +190,42 @@ public class AdminMenu extends Menu {
         io.println("\n  All bidder threads finished. Current state:");
         printAuctionDetails(auctionId);
     }
+    public void samplerun(User admin) {
+        while (true) {
+            header(admin);
+            io.println("  --- Users ---                      --- Auctions ---");
+            io.println("   1. List users                      5. All auctions");
+            io.println("   2. Activate / deactivate user      6. Auction details");
+            io.println("   3. Delete user                     7. Force-close auction now");
+            io.println("   4. Categories (list / add)         8. Cancel auction");
+            io.println("  --- Reports & files ---             9. View auction summary file");
+            io.println("  10. Statistics                     11. Highest-value sales");
+            io.println("  12. Export CSV files               13. Import categories from CSV");
+            io.println("  --- Concurrency & Java demos ---");
+            io.println("  14. Simulate competing bidders (threads)");
+            io.println("  15. Race-condition demo            16. Java concepts demo");
+            io.println("  17. Notifications                  18. My profile        0. Logout");
+            switch (io.readInt("  Choice: ", 0, 18)) {
+                case 1: safely(this::listUsers); break;
+                case 2: safely(() -> toggleUser(admin)); break;
+                case 3: safely(() -> deleteUser(admin)); break;
+                case 4: safely(this::categories); break;
+                case 5: safely(() -> printAuctionTable(ctx.auctionService.listAll())); break;
+                case 6: safely(() -> printAuctionDetails(io.readInt("  Auction id: ", 1, Integer.MAX_VALUE))); break;
+                case 7: safely(this::forceClose); break;
+                case 8: safely(() -> cancel(admin)); break;
+                case 9: safely(() -> io.println(ctx.auctionService.readSummary(io.readInt("  Auction id: ", 1, Integer.MAX_VALUE)))); break;
+                case 10: safely(this::statistics); break;
+                case 11: safely(this::topSales); break;
+                case 12: safely(this::export); break;
+                case 13: safely(this::importCategories); break;
+                case 14: safely(this::simulate); break;
+                case 15: safely(() -> RaceConditionDemo.run()); break;
+                case 16: ConceptsDemo.run(); break;
+                case 17: showNotifications(admin); break;
+                case 18: profileScreen(admin); break;
+                default: return;
+            }
+        }
+    }
 }
